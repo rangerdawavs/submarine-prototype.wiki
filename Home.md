@@ -10,6 +10,6 @@ This is the home of the SpaceRoomba, the first prototype in the road towards the
 # How does it work?
    The SpaceRoomba has a main fan which creates a cushion of air. Using this frictionless environment, small quadcopter motors can adjust the attitude of the vehicle using a PID control algorithm. 
 
-#What does the future hold?
+ # What does the future hold?
       Right now we are working on having the raspberry pi send a desired angle to the arduino. The arduino will adjust to point at this desired direction. Afterwards, a PID for linear motion will be tuned, which will allow the vehicle to translate to the desired point.  This will allow the vehicle to always move towards the center. Eventually, we want to be able to send a trajectory through the raspberry pi and have the vehicle follow it.
 
