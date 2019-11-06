@@ -1,3 +1,0 @@
-# camera library
-
-## description
